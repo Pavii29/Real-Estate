@@ -1,0 +1,11 @@
+PropertyType,City,Locality,Bedrooms,Bathrooms,SquareFeet,ListYear
+Villa,Delhi,Gurgaon,2,2,1400,2025
+Plot,Delhi,Hauz Khas,0,0,1776,2025
+Villa,Bengaluru,Whitefield,1,4,999,2025
+Villa,Delhi,Saket,3,1,3288,2025
+Independent House,Bengaluru,Whitefield,4,4,2940,2024
+Apartment,Bengaluru,Whitefield,5,4,1399,2024
+Apartment,Bengaluru,Koramangala,1,4,1265,2023
+Apartment,Mumbai,Thane,5,3,3146,2024
+Commercial Space,Mumbai,Andheri,4,4,3128,2025
+Apartment,Mumbai,Andheri,5,2,2987,2025
